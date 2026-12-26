@@ -1,0 +1,5 @@
+name: style_lock
+title: 畫風鎖定 Style Lock
+description: 將 moodboard 變成可測試、可凍結嘅畫風配方同 style bible，令成個系列每鏡畫風一致唔漂移。
+category: Media
+include_in_prompt: true
